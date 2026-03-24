@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLIX | Web Development</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #050505;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .dev-card {
+            background: #0f0f0f;
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #ff0000;
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.1);
+            max-width: 500px;
+        }
+        h1 {
+            color: #ff0000;
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+            text-transform: uppercase;
+        }
+        ul {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 30px;
+            color: #bbb;
+        }
+        ul li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        ul li::before {
+            content: "•";
+            color: #ff0000;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .order-btn {
+            display: inline-block;
+            background-color: #ff0000;
+            color: white;
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .order-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(255, 0, 0, 0.4);
+        }
+        .back {
+            display: block;
+            margin-top: 25px;
+            color: #666;
+            text-decoration: none;
+        }
+        .back:hover { color: #ff0000; }
+    </style>
+</head>
+<body>
+
+    <div class="dev-card">
+        <h1>WEB DEVELOPMENT</h1>
+        <ul>
+            <li>Custom Landing Pages (Gaming Style)</li>
+            <li>Fast & Responsive Design</li>
+            <li>Modern UI/UX (Red & Black Theme)</li>
+            <li>SEO Optimized for Search Engines</li>
+        </ul>
+        
+        <a href="https://discord.gg/4FJrA2GZ" target="_blank" class="order-btn">ORDER YOUR WEBSITE</a>
+        
+        <a href="services.html" class="back">← Return to Services</a>
+    </div>
+
+</body>
+</html>

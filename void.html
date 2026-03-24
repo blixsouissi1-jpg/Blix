@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLIX | THE VOID</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: #000;
+            color: #ff0000;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        /* حاوية باش تجمع كل شيء في الوسط */
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 10vw, 6rem);
+            text-shadow: 0 0 20px #ff0000;
+            letter-spacing: 10px;
+            animation: glitch 1.5s infinite;
+        }
+
+        p {
+            font-size: 1.2rem;
+            letter-spacing: 5px;
+            color: white;
+            opacity: 0.8;
+            margin-bottom: 30px;
+        }
+
+        @keyframes glitch {
+            0% { transform: skew(0deg); }
+            20% { transform: skew(-2deg); color: white; }
+            40% { transform: skew(2deg); }
+            60% { transform: skew(-1deg); color: #ff0000; }
+            80% { transform: skew(1deg); }
+            100% { transform: skew(0deg); }
+        }
+
+        .back-btn {
+            color: white;
+            text-decoration: none;
+            border: 2px solid #ff0000;
+            padding: 15px 30px;
+            font-weight: bold;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        .back-btn:hover {
+            background: #ff0000;
+            color: black;
+            box-shadow: 0 0 30px #ff0000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>VOID ACCESS</h1>
+        <p>SYSTEM BREACHED... WELCOME BLIX</p>
+        <a href="blix.html" class="back-btn">RETURN TO REALITY</a>
+    </div>
+
+</body>
+</html>

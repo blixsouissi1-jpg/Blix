@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>أول مشروع ليا</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            padding-top: 50px;
+            transition: 0.5s;
+        }
+        h1 { color: #333; }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <h1>مرحباً بك في عالم البرمجة! 🚀</h1>
+    <p>هذا أول موقع ويب نصنعو وحدي.</p>
+    
+    <button onclick="changeColor()">بدّل اللون!</button>
+
+    <script>
+        function changeColor() {
+            // كود جافاسكريبت بسيط يغير لون الخلفية عشوائياً
+            const colors = ['#ffadad', '#ffd6a5', '#fdffb6', '#caffbf', '#9bfbc0', '#a0c4ff'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+
+</body>
+</html>

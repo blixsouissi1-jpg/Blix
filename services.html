@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLIX | My Services</title>
+    <style>
+        /* هوني يبدا الـ CSS */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #050505;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            color: #ff0000;
+            text-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+        }
+        .service-card {
+            background: #0f0f0f;
+            border: 1px solid #333;
+            padding: 30px;
+            border-radius: 15px;
+            transition: 0.4s;
+            border-bottom: 4px solid #ff0000;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: white;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
+        }
+
+        /* هذا هو الـ CSS متاع البوتون الجديد */
+        .btn-home {
+            margin-top: 50px;
+            background-color: transparent;
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border: 2px solid #ff0000;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.4s;
+            display: inline-block;
+            cursor: pointer;
+        }
+        .btn-home:hover {
+            background-color: #ff0000;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+            transform: scale(1.05);
+        }
+        /* هوني يوفى الـ CSS */
+    </style>
+</head>
+<body>
+
+    <h1>My Services</h1>
+
+    <div class="services-container">
+        <div class="service-card">
+    <h2>PC Optimization</h2>
+    <p>Boost your FPS in Warzone, RDR1, and other games.</p>
+    <br>
+    <a href="discord.html" class="btn-home" style="margin-top: 10px; padding: 8px 20px; font-size: 0.8rem;">GET STARTED</a>
+</div>
+        <div class="service-card">
+    <h2>Web Development</h2>
+    <p>Professional landing pages and websites with modern designs.</p>
+    <br>
+    <a href="webdev.html" class="btn-home" style="margin-top: 10px; padding: 8px 20px; font-size: 0.8rem;">VIEW DETAILS</a>
+</div>
+        <div class="service-card">
+    <h2>Gaming Support</h2>
+    <p>Fixing emulator textures and technical troubleshooting for gamers.</p>
+    <br>
+    <a href="support.html" class="btn-home" style="margin-top: 10px; padding: 8px 20px; font-size: 0.8rem;">GET HELP</a>
+</div>
+    </div>
+
+    <a href="blix.html" class="btn-home">RETURN TO HOME</a>
+
+</body>
+</html>

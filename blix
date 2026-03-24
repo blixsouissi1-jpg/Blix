@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLIX | My Services</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #050505;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+        }
+        h1 {
+            font-size: 3rem;
+            color: #ff0000;
+            text-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+        }
+        .service-card {
+            background: #0f0f0f;
+            border: 1px solid #333;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: 0.4s;
+            border-bottom: 4px solid #ff0000;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: white;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
+        }
+        .service-card h2 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        .service-card p {
+            color: #888;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .back-home {
+            margin-top: 50px;
+            color: #888;
+            text-decoration: none;
+            border-bottom: 1px solid #888;
+            transition: 0.3s;
+        }
+        .back-home:hover { color: #ff0000; border-color: #ff0000; }
+    </style>
+</head>
+<body>
+
+    <h1>My Services</h1>
+
+    <div class="services-container">
+        <div class="service-card">
+            <h2>PC Optimization</h2>
+            <p>Boost your FPS in Warzone, RDR1, and other games. Windows tuning for maximum performance.</p>
+        </div>
+
+        <div class="service-card">
+            <h2>Web Development</h2>
+            <p>Creating professional landing pages and websites with modern designs (Black & Red style).</p>
+        </div>
+
+        <div class="service-card">
+            <h2>Gaming Support</h2>
+            <p>Fixing emulator textures (Xenia, PPSSPP), visual sharpness, and technical troubleshooting.</p>
+        </div>
+    </div>
+
+    <a href="blix.html" class="back-home">Return to Home</a>
+
+</body>
+</html>
